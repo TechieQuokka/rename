@@ -1,0 +1,14 @@
+# Binaries
+/rename
+*.exe
+*.test
+*.out
+
+# Temp files left by an interrupted run
+.rename-*.tmp
+.*.zip.*.tmp
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
